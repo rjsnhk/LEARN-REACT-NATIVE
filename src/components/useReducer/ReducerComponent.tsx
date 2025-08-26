@@ -2,8 +2,11 @@ import { View, Text, Button } from 'react-native'
 import React, { useReducer } from 'react'
 
 const ReducerComponent = () => {
-  const initialValue={count:0};
-  const reducer=(state,action)=>{
+  interface State{
+    count:number
+  }
+  const initialValue:State={count:0};
+  const reducer=(state:State,action:{type:string})=>{
     switch(action.type){
       case 'increase': return {count:state.count+1};
       case 'decrease': return {count:state.count-1};

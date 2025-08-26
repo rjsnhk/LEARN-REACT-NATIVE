@@ -16,6 +16,7 @@ import TaskMangor from '../components/state/TaskMangor';
 import FetchData from '../components/useEffect/FetchData';
 import UserFetch from '../components/useEffect/UserFetch';
 import ReducerComponent from '../components/useReducer/ReducerComponent';
+import TodoList from '../components/useReducer/TodoList';
 
 
 
@@ -68,7 +69,9 @@ const AllLearning = () => {
       {/* <FetchData /> */}
       {/* <UserFetch /> */}
 
-      <ReducerComponent />
+      {/* <ReducerComponent /> */}
+
+      <TodoList />
 
     </View>
   )
